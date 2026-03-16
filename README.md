@@ -61,12 +61,6 @@ This is a full ESP32 project that checks OpenWeather rain forecast, monitors Blu
 ## 📁 GitHub Upload
 This repo is already pushed to: https://github.com/amoghwarang/Smart_Umbrella
 
-## 🔗 More Projects
-- [Play](https://github.com/amoghwarang/play)
-- [Pro](https://github.com/amoghwarang/pro)
-- [PS](https://github.com/amoghwarang/ps)
-- [Paysa](https://github.com/amoghwarang/paysa)
-
 ## License
 MIT
 
