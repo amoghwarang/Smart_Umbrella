@@ -1,0 +1,16 @@
+# Arduino/ESP32 repo ignores
+*.bin
+*.elf
+*.hex
+*.log
+*.tmp
+*.bak
+*.pyc
+build/
+.vscode/
+*.zip
+*.tar
+*.tar.gz
+
+# Hide local secret file
+secrets.h
