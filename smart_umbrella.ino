@@ -19,7 +19,7 @@ const char* ssid = WIFI_SSID;
 const char* password = WIFI_PASSWORD;
 const char* BOT_TOKEN = TELEGRAM_BOT_TOKEN;
 const char* CHAT_ID = TELEGRAM_CHAT_ID;
-String OPENWEATHER_API_KEY = OPENWEATHER_API_KEY;
+String openweatherApiKey = OPENWEATHER_API_KEY;
 String LAT = LATITUDE;
 String LON = LONGITUDE;
 
@@ -108,7 +108,7 @@ void setup() {
   Serial.println("WiFi Connected");
   secured_client.setInsecure();
 
-  String url = "https://api.openweathermap.org/data/2.5/forecast?lat=" + LAT + "&lon=" + LON + "&units=metric&appid=" + OPENWEATHER_API_KEY;
+  String url = "https://api.openweathermap.org/data/2.5/forecast?lat=" + LAT + "&lon=" + LON + "&units=metric&appid=" + openweatherApiKey;
   HTTPClient http;
   http.begin(url);
   int httpCode = http.GET();
